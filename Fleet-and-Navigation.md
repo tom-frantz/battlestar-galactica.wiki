@@ -8,4 +8,22 @@
  + Rendezvous 
  + Strike missions
  + Scouting
-- Use radios to communicate. If a fleet leaves radio contact/visual contact, they will blink out of existence till they resurface.
+- Use radios to communicate. If a fleet leaves radio contact/visual contact, they will blink out of existence till they resurface.  
+
+- Ships can have different compartments, each with their own health and other attributes.
+- Ships can be modified to make different compartments, or retrofit them for other purposes
+- Ships can be damaged and repaired
+- Ships can move between fleets
+- 
+
+## Code Structures #
+Code Structures for classes and definitions
+
+### FleetHandler #
+`fleets`: A list of `Fleet` Objects
+
+### Fleet #
+`ships`: A list of `Ship` objects.
+
+### Ship #
+`ID`: The ID of the ship. The BattleStar will take 0, vipers take the next set, then raptors, and so on.
