@@ -16,7 +16,6 @@
 - Ships can be modified to make different compartments, or retrofit them for other purposes
 - Ships can be damaged and repaired
 - Ships can move between fleets
-- 
 
 ## Code Structures #
 Code Structures for classes and definitions
