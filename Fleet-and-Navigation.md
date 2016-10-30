@@ -24,6 +24,8 @@ Code Structures for classes and definitions
 ### FleetHandler #
 `fleets`: A list of `Fleet` Objects  
 
+This will also soon contain all the methods, such as `apply_damage()` or `increase_fire_rate()` that can be applied to ships, or an entire fleet.  
+
 ***
 
 ### Fleet #
@@ -34,14 +36,31 @@ Code Structures for classes and definitions
 ***
 
 ### Ship #
-`ID`: The ID of the ship. The BattleStar will take 0, vipers take the next set, then raptors, and so on. i.e., `0`  
-`name`: The Name of the ship, i.e., `Colonial One`  
-`structure`: A list of the layers of hull and armor, which then each have their own max health and current health. i.e., `[['1000', '500'], ['100', '90']]`  
+`ID`: The ID of the ship. The BattleStar will take 0, vipers take the next set, then raptors, and so on. i.e., `0`.  
+`name`: The Name of the ship, i.e., `'Colonial One'`. 
+`crew`: The crew number for the ship. 
+`structure`: A list of the layers of hull and armor, which then each have their own max health and current health. i.e., `{'armor': [1000, 500], 'hull': [100, 90]}`.   
 `modules`: A list of module objects.  
 `mass`: Used for propulsion calculations. Every module will have mass, and this will just define the whole ship's mass  
 `acceleration`: The speed of the ship. Defined from engine modules and mass of the ship  
 
+
 *** 
 
 ### Modules #
-`Name`: The the name of the module 
+`name`: The the name of the module.   
+
+***
+
+### Module Types #
+`command`: The Command hub for ships. Can be a `navigation` if no need for a dedicated command base.   
+`navigation`:  Where the ship is piloted from. Can also double as a `command` module.  
+`propulsion`: Every ship needs engines.  
+`fuel_storage`: Fuel for `propulsion` module  
+`cabin`: Somewhere for crew. Not needed if drone.  
+`power`: Something to generate power for computers/navigation. Other modules can require power.  
+`life_support`: The support for the crew. For vipers, this comes in the form of their space suits.  
+
+***
+
+
