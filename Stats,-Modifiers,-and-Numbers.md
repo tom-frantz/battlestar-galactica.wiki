@@ -3,11 +3,14 @@ This is a page that details all the stats and numbers present for everything in 
 
 ## Fleet, Ship and Module stats 
 
-*** 
-
-
+Stuff for the fleet.
 
 *** 
+
+Stuff for the ship
+
+*** 
+
 all modules will have a `mass` variable. 
  
 ### Weapons   
@@ -18,8 +21,8 @@ all modules will have a `mass` variable.
 `
 
 ### Navigation  
-`warp_planning`: The speed in which a warp course can be plotted / refined
-`manoeuvre`: The maneuverability of a ship. Works in junction with the engines and skill of the pilot.
+`warp_planning`: The speed in which a warp course can be plotted / refined  
+`manoeuvre`: The maneuverability of a ship. Works in junction with the engines and skill of the pilot.  
 
 ### Propulsion   
 
