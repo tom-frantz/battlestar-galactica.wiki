@@ -9,6 +9,7 @@
   - Strike missions
   - Scouting
 - Use radios to communicate. If a fleet leaves radio contact/visual contact, they will blink out of existence till they resurface.    
+- Fleets can move around a Solar System, to other bodies in the system
 
 ***
 
@@ -27,6 +28,8 @@ Code Structures for classes and definitions
 
 ### Fleet #
 `ships`: A list of `Ship` objects.  
+`acceleration`: The acceleration of the slowest ship. Saved here for simplicity sake.     
+`location`: The location of the fleet. The type of location, i.e. `orbit`, and the position itself, i.e. `Caprica` should be saved     
 
 ***
 
@@ -34,7 +37,9 @@ Code Structures for classes and definitions
 `ID`: The ID of the ship. The BattleStar will take 0, vipers take the next set, then raptors, and so on. i.e., `0`  
 `name`: The Name of the ship, i.e., `Colonial One`  
 `structure`: A list of the layers of hull and armor, which then each have their own max health and current health. i.e., `[['1000', '500'], ['100', '90']]`  
-`modules`: A list of module objects.
+`modules`: A list of module objects.  
+`mass`: Used for propulsion calculations. Every module will have mass, and this will just define the whole ship's mass  
+`acceleration`: The speed of the ship. Defined from engine modules and mass of the ship  
 
 *** 
 
