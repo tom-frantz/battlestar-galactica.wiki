@@ -68,9 +68,15 @@ These are all the names of subsystems, and stats are assigned to them. Ones abov
 `command`: The Command hub for ships.    
 `weapons`: The weapons systems for the ship.  
 `hanger`: The docking bay for vipers/raptors and other smaller ships.  
-`research`: Allows for research and development of special projects among the fleet.   
-`logistics`: Improves logistics and management throughout the fleet.
-`computing`: Works in a similar fashion to logistics, can also be used for other purposes.
-`pilot's_briefing_room`: Where pilots can be briefed for their missions.
-`launch_deck`: Allows for the use of launch pods for rapid deployment.
+`engineering_bay`: Allows for engineering projects to be completed.  
+`research`: Allows for research and development of special projects among the fleet.     
+`logistics`: Improves logistics and management throughout the fleet.   
+`computing`: Works in a similar fashion to logistics, can also be used for other purposes.   
+`pilot's_briefing_room`: Where pilots can be briefed for their missions.   
+`launch_deck`: Allows for the use of launch pods for rapid deployment.  
+`prison`: Allows for the capture and storage of prisioners.   
+`chapel`: Allows for a dedicated space for religious purposes.     
+`recreational`: Allows for a rec space.    
+`court`: A dedicated justice department can effect the population's happiness/morale/contention.    
+`cargo_bay`: A dedicated spot for storing large cargo.      
 
