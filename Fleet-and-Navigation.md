@@ -21,39 +21,40 @@
 ## Code Structures #
 Code Structures for classes and definitions
 
-### FleetHandler #
+### FleetHandler (object) #
 `fleets`: A list of `Fleet` Objects  
 
 This will also soon contain all the methods, such as `apply_damage()` or `increase_fire_rate()` that can be applied to ships, or an entire fleet.  
 
 ***
 
-### Fleet #
+### Fleet (object) #
 `ships`: A list of `Ship` objects.  
 `acceleration`: The acceleration of the slowest ship. Saved here for simplicity sake.     
 `location`: The location of the fleet. The type of location, i.e. `orbit`, and the position itself, i.e. `Caprica` should be saved     
 
 ***
 
-### Ship #
+### Ship (object) #
 `ID`: The ID of the ship. The BattleStar will take 0, vipers take the next set, then raptors, and so on. i.e., `0`.  
 `name`: The Name of the ship, i.e., `'Colonial One'`. 
 `crew`: The crew number for the ship. 
 `structure`: A list of the layers of hull and armor, which then each have their own max health and current health. i.e., `{'armor': [1000, 500], 'hull': [100, 90]}`.   
-`modules`: A list of module objects.  
-`mass`: Used for propulsion calculations. Every module will have mass, and this will just define the whole ship's mass  
-`acceleration`: The speed of the ship. Defined from engine modules and mass of the ship  
+`subsystems`: A list of module objects.  
+`mass`: mass of the ship  
+`acceleration`: The speed of the ship. Defined from engine subsystem and mass of the ship  
 
 
 *** 
 
-### Modules #
+### Subsystems (object) #
 `name`: The the name of the module.   
+
 
 ***
 
-### Module Types #
-`command`: The Command hub for ships. Can be a `navigation` if no need for a dedicated command base.   
+### Subsystem Types    
+These are all the names of subsystems, and stats are assigned to them. Ones above the HR are compulsory for every ship unless stated otherwise, and below are extras for special bonuses.      
 `navigation`:  Where the ship is piloted from. Can also double as a `command` module.  
 `propulsion`: Every ship needs engines.  
 `fuel_storage`: Fuel for `propulsion` module  
@@ -62,5 +63,11 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 `life_support`: The support for the crew. For vipers, this comes in the form of their space suits.  
 
 ***
+
+`command`: The Command hub for ships.    
+`weapons`: The weapons systems for the ship.  
+`landing`: The docking bay for vipers/raptors and other smaller ships.  
+`research`: Allows for research and development of special projects among the fleet.   
+`logistics`: Improves logistics and management throughout the fleet.
 
 
