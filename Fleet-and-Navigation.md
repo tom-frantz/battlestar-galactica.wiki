@@ -40,7 +40,7 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 `name`: The Name of the ship, i.e., `'Colonial One'`. 
 `crew`: The crew number for the ship. 
 `structure`: A list of the layers of hull and armor, which then each have their own max health and current health. i.e., `{'armor': [1000, 500], 'hull': [100, 90]}`.   
-`subsystems`: A list of module objects.  
+`subsystems`: A list of subsystem objects.  
 `mass`: mass of the ship  
 `acceleration`: The speed of the ship. Defined from engine subsystem and mass of the ship  
 
@@ -48,8 +48,9 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 *** 
 
 ### Subsystems (object) #
-`name`: The the name of the module.   
-
+`name`: The the name of the subsystem.    
+`hp`: The max and current HP for subsystem.   
+`stats`: The stats and bonuses the subsystem provides to the ship.
 
 ***
 
