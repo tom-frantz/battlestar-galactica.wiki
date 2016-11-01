@@ -67,8 +67,10 @@ These are all the names of subsystems, and stats are assigned to them. Ones abov
 
 `command`: The Command hub for ships.    
 `weapons`: The weapons systems for the ship.  
-`landing`: The docking bay for vipers/raptors and other smaller ships.  
+`hanger`: The docking bay for vipers/raptors and other smaller ships.  
 `research`: Allows for research and development of special projects among the fleet.   
 `logistics`: Improves logistics and management throughout the fleet.
-
+`computing`: Works in a similar fashion to logistics, can also be used for other purposes.
+`pilot's_briefing_room`: Where pilots can be briefed for their missions.
+`launch_deck`: Allows for the use of launch pods for rapid deployment.
 
