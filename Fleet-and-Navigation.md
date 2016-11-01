@@ -58,7 +58,7 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 ### Subsystem Types    
 These are all the names of subsystems, and stats are assigned to them. Ones above the HR are compulsory for every ship unless stated otherwise, and below are extras for special bonuses.      
 `navigation`:  Where the ship is piloted from. Can also double as a `command` module. Stats: `'manoeuvre', 'warp_timer'`   
-`propulsion`: Every ship needs engines. Stats: `'thrust_max', 'thrust_current', 'manoeuvre'`   
+`propulsion`: Every ship needs engines. Stats: `'thrust_max', 'thrust_current', 'manoeuvre', 'fuel_consumption'`   
 `fuel_storage`: Fuel for `propulsion` module. Stats: `'max', 'current', 'fuel_type'`    
 `cabin`: Somewhere for crew. Not needed if drone or probe. Can have multiple depending on quality wanted. Stats: `'max', 'current', 'quality'`    
 `power`: Something to generate power for computers/navigation. Other modules can require power. Stats: `'max', 'current', 'distribution'`     
@@ -69,15 +69,15 @@ These are all the names of subsystems, and stats are assigned to them. Ones abov
 `command`: The Command hub for ships. Stats: `'planning', 'organisation', 'skill_bonus'`      
 `weapons`: The weapons systems for the ship. Stats: `'rate_of_fire', 'damage'`    
 `hanger`: The docking bay for vipers/raptors and other smaller ships. Stats: `'max', 'current'`    
-`engineering_bay`: Allows for engineering projects to be completed. Stats: ``    
-`research`: Allows for research and development of special projects among the fleet. Stats: ``        
-`logistics`: Improves logistics and management throughout the fleet. Stats: ``      
-`computing`: Works in a similar fashion to logistics, can also be used for other purposes. Stats: ``    
-`pilot's_briefing_room`: Where pilots can be briefed for their missions. Stats: ``     
-`launch_deck`: Allows for the use of launch pods for rapid deployment. Stats: ``    
-`prison`: Allows for the capture and storage of prisioners. Stats: ``     
-`chapel`: Allows for a dedicated space for religious purposes. Stats: ``        
-`recreational`: Allows for a rec space. Stats: ``       
-`court`: A dedicated justice department can effect the population's happiness/morale/contention. Stats: ``       
+`engineering_bay`: Allows for engineering projects to be completed. Stats: `'max_facility', 'repair_speed', 'construction_speed'`    
+`research`: Allows for research and development of special projects among the fleet. Stats: `'max_facility', 'speed'`        
+`logistics`: Improves logistics and management throughout the fleet. Stats: `'speed', 'capacity'`      
+`computing`: Works in a similar fashion to logistics, can also be used for other purposes. Stats: `'speed', 'vulnerability`    
+`pilot's_briefing_room`: Where pilots can be briefed for their missions. Stats: `'planning', 'organisation', 'skill_boost', 'morale'`     
+`launch_deck`: Allows for the use of launch pods for rapid deployment. Stats: `'capacity', 'speed', 'faultiness`    
+`prison`: Allows for the capture and storage of prisoners. Stats: `'capacity', 'security'`     
+`chapel`: Allows for a dedicated space for religious purposes. Stats: `'size', 'beauty'`        
+`recreational`: Allows for a rec space. Stats: `'size', 'furnishing'`       
+`court`: A dedicated justice department can effect the population's happiness/morale/contention. Stats: `'size'`       
 `cargo_bay`: A dedicated spot for storing large cargo. Stats: `'max', 'current', 'storage'`        
 
