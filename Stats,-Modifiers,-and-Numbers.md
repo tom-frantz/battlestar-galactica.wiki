@@ -35,7 +35,7 @@ Stuff for the ship
 `cabin_max`: The max amount of housing for this cabin.   
 `cabin_current`: The amount of people housed currently.    
 `cabin_quality`: The quality of the cabin. increases morale.   
-`type`: What type of cabin it is, allowing for unique bonuses, i.e. `pilot's_cabin` would give pilots quicker response times.
+`type`: What type of cabin it is, allowing for unique bonuses, i.e. `pilot's_cabin` would give pilots quicker response times.    
 `cabins`: The total amount of cabins. Each inherit the properties above.    
 
 ### Power   
