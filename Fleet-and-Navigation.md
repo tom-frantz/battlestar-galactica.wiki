@@ -51,32 +51,33 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 `name`: The the name of the subsystem.    
 `hp`: The max and current HP for subsystem.   
 `stats`: The stats and bonuses the subsystem provides to the ship.
+`power`: max and current power to the subsystem
 
 ***
 
 ### Subsystem Types    
 These are all the names of subsystems, and stats are assigned to them. Ones above the HR are compulsory for every ship unless stated otherwise, and below are extras for special bonuses.      
-`navigation`:  Where the ship is piloted from. Can also double as a `command` module.  
-`propulsion`: Every ship needs engines.  
-`fuel_storage`: Fuel for `propulsion` module  
-`cabin`: Somewhere for crew. Not needed if drone.  
-`power`: Something to generate power for computers/navigation. Other modules can require power.  
-`life_support`: The support for the crew. For vipers, this comes in the form of their space suits.  
+`navigation`:  Where the ship is piloted from. Can also double as a `command` module. Stats: `'manoeuvre', 'warp_timer'`   
+`propulsion`: Every ship needs engines. Stats: `'thrust', 'manoeuvre'`   
+`fuel_storage`: Fuel for `propulsion` module. Stats: `'max', 'current'`    
+`cabin`: Somewhere for crew. Not needed if drone or probe. Can have multiple depending on quality wanted. Stats: `'max', 'current', 'quality'`    
+`power`: Something to generate power for computers/navigation. Other modules can require power. Stats: `'max', 'current'`     
+`life_support`: The support for the crew. For vipers, this comes in the form of their space suits. Stats: `'max', 'current'`    
 
 ***
 
-`command`: The Command hub for ships.    
-`weapons`: The weapons systems for the ship.  
-`hanger`: The docking bay for vipers/raptors and other smaller ships.  
-`engineering_bay`: Allows for engineering projects to be completed.  
-`research`: Allows for research and development of special projects among the fleet.     
-`logistics`: Improves logistics and management throughout the fleet.   
-`computing`: Works in a similar fashion to logistics, can also be used for other purposes.   
-`pilot's_briefing_room`: Where pilots can be briefed for their missions.   
-`launch_deck`: Allows for the use of launch pods for rapid deployment.  
-`prison`: Allows for the capture and storage of prisioners.   
-`chapel`: Allows for a dedicated space for religious purposes.     
-`recreational`: Allows for a rec space.    
-`court`: A dedicated justice department can effect the population's happiness/morale/contention.    
-`cargo_bay`: A dedicated spot for storing large cargo.      
+`command`: The Command hub for ships. Stats: `'planning', 'organisation', ' `      
+`weapons`: The weapons systems for the ship. Stats: ``    
+`hanger`: The docking bay for vipers/raptors and other smaller ships. Stats: ``    
+`engineering_bay`: Allows for engineering projects to be completed. Stats: ``    
+`research`: Allows for research and development of special projects among the fleet. Stats: ``        
+`logistics`: Improves logistics and management throughout the fleet. Stats: ``      
+`computing`: Works in a similar fashion to logistics, can also be used for other purposes. Stats: ``    
+`pilot's_briefing_room`: Where pilots can be briefed for their missions. Stats: ``     
+`launch_deck`: Allows for the use of launch pods for rapid deployment. Stats: ``    
+`prison`: Allows for the capture and storage of prisioners. Stats: ``     
+`chapel`: Allows for a dedicated space for religious purposes. Stats: ``        
+`recreational`: Allows for a rec space. Stats: ``       
+`court`: A dedicated justice department can effect the population's happiness/morale/contention. Stats: ``       
+`cargo_bay`: A dedicated spot for storing large cargo. Stats: ``        
 
