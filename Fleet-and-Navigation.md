@@ -51,7 +51,10 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 `name`: The the name of the subsystem.    
 `hp`: The max and current HP for subsystem.   
 `stats`: The stats and bonuses the subsystem provides to the ship.
-`power`: max and current power to the subsystem
+`power`: max and current power to the subsystem.   
+`crew_max`: The maximum amount of crew available.   
+`crew_optimal`: How many crew members are needed to make it function at %100.   
+`crew`: Any special people assigned to the position.
 
 ***
 
@@ -60,7 +63,7 @@ These are all the names of subsystems, and stats are assigned to them. Ones abov
 `navigation`:  Where the ship is piloted from. Can also double as a `command` module. Stats: `'manoeuvre', 'warp_timer'`   
 `propulsion`: Every ship needs engines. Stats: `'thrust_max', 'thrust_current', 'manoeuvre', 'fuel_consumption'`   
 `fuel_storage`: Fuel for `propulsion` module. Stats: `'max', 'current', 'fuel_type'`    
-`cabin`: Somewhere for crew. Not needed if drone or probe. Can have multiple depending on quality wanted. Stats: `'max', 'current', 'quality'`    
+`cabin`: Somewhere for crew. Not needed if drone or probe. Can have multiple depending on quality wanted. Stats: `'max', 'current', 'quality', 'type'`    
 `power`: Something to generate power for computers/navigation. Other modules can require power. Stats: `'max', 'current', 'distribution'`     
 `life_support`: The support for the crew. For vipers, this comes in the form of their space suits. Stats: `'max', 'current'`    
 
