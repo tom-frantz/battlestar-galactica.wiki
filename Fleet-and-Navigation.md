@@ -58,17 +58,17 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 ### Subsystem Types    
 These are all the names of subsystems, and stats are assigned to them. Ones above the HR are compulsory for every ship unless stated otherwise, and below are extras for special bonuses.      
 `navigation`:  Where the ship is piloted from. Can also double as a `command` module. Stats: `'manoeuvre', 'warp_timer'`   
-`propulsion`: Every ship needs engines. Stats: `'thrust', 'manoeuvre'`   
-`fuel_storage`: Fuel for `propulsion` module. Stats: `'max', 'current'`    
+`propulsion`: Every ship needs engines. Stats: `'thrust_max', 'thrust_current', 'manoeuvre'`   
+`fuel_storage`: Fuel for `propulsion` module. Stats: `'max', 'current', 'fuel_type'`    
 `cabin`: Somewhere for crew. Not needed if drone or probe. Can have multiple depending on quality wanted. Stats: `'max', 'current', 'quality'`    
-`power`: Something to generate power for computers/navigation. Other modules can require power. Stats: `'max', 'current'`     
+`power`: Something to generate power for computers/navigation. Other modules can require power. Stats: `'max', 'current', 'distribution'`     
 `life_support`: The support for the crew. For vipers, this comes in the form of their space suits. Stats: `'max', 'current'`    
 
 ***
 
-`command`: The Command hub for ships. Stats: `'planning', 'organisation', ' `      
-`weapons`: The weapons systems for the ship. Stats: ``    
-`hanger`: The docking bay for vipers/raptors and other smaller ships. Stats: ``    
+`command`: The Command hub for ships. Stats: `'planning', 'organisation', 'skill_bonus'`      
+`weapons`: The weapons systems for the ship. Stats: `'rate_of_fire', 'damage'`    
+`hanger`: The docking bay for vipers/raptors and other smaller ships. Stats: `'max', 'current'`    
 `engineering_bay`: Allows for engineering projects to be completed. Stats: ``    
 `research`: Allows for research and development of special projects among the fleet. Stats: ``        
 `logistics`: Improves logistics and management throughout the fleet. Stats: ``      
@@ -79,5 +79,5 @@ These are all the names of subsystems, and stats are assigned to them. Ones abov
 `chapel`: Allows for a dedicated space for religious purposes. Stats: ``        
 `recreational`: Allows for a rec space. Stats: ``       
 `court`: A dedicated justice department can effect the population's happiness/morale/contention. Stats: ``       
-`cargo_bay`: A dedicated spot for storing large cargo. Stats: ``        
+`cargo_bay`: A dedicated spot for storing large cargo. Stats: `'max', 'current', 'storage'`        
 
