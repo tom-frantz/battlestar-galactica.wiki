@@ -13,8 +13,14 @@ Stuff for the ship
 *** 
 
 ## Subsystem stats   
-`mass`: How much the module weighs in total.
- 
+`name`: The name of the subsystem.   
+`hp`: The hitpoints for the subsystem.   
+`stats`: The stats of each subsystem. Neatly organized below for your pleasure.   
+`power`: How much power is required for the subsystem to work properly.
+`crew_max`: How many crew members can use this at once.   
+`crew_optimal`: How many crew members are needed to make this work at 100% efficiency.
+`crew_current`: How many are currently working it. 
+
 ### Navigation   
 `manoeuvre`: How limiting the pilot's cabin is in terms of manoeuvrability.   
 `warp_timer`: How quickly warp courses can be plotted in this ship.   
@@ -64,22 +70,57 @@ Stuff for the ship
 `hanger_max`: The max amount the hanger can hold.   
 `hanger_current`: The current amount taken.    
 
-### Engineering Bay
+### Engineering Bay    
+`max_facility`: The maximum level of which something can be done with the bay.   
+`max_repair_speed`: The maximum speed something can be repaired.   
+`max_construction_speed`: The maximum speed something can be constructed in.   
 
 ### Research
+`max_facility`: Maximum level of research that can be completed.   
+`speed`: How quickly the research can be completed.    
 
 ### Logistics
+`speed`: How quickly supplies can be distributed effectively.    
+`capacity`: How many supplies it can handle coming through it effectively per turn.   
+`effectiveness`: How effective it is at doing it's job.
 
 ### Computer Lab
+`speed`: How quickly something can be done.    
 
 ### Pilot's Briefing Room
+`planning`:
+`organisation`:
+`skill_boost`:
+`morale`:
 
 ### Launch Deck
+`capacity`:   
+`speed`:
+`faultiness`:
 
 ### Prison
+`capacity`:
+`security`:
+
+### Chapel
+`size`:
+`quality`:
 
 ### Recreation
+`size`:
+`quality`:
 
 ### Court
+`size`:
+`quality`:
 
 ### Cargo Hold
+`cargo_max`:
+`cargo_current`:
+`current_storage`:
+
+# General notes
+Ship facilities only provide a cap, people provide the actual skill.    
+i.e., if a person has a level 20 for engineering, but the engineering bay is only level 1, they won't be able to do much better than that. If a person has only a level 1, and is in a level 20 engineering bay, they will only be able to do what they can.    
+
+Some facilities/stats will provide a constant bonus (Gun damage), but may vary in other aspects (Accuracy).
