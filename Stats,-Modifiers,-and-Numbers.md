@@ -1,4 +1,4 @@
-# Stats and Numbers    
+# Stats    
 This is a page that details all the stats and numbers present for everything in the game
 
 ## Fleet Stats   
