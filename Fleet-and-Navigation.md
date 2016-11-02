@@ -74,7 +74,7 @@ These are all the names of subsystems, and stats are assigned to them. Ones abov
 `hanger`: The docking bay for vipers/raptors and other smaller ships. Stats: `'max', 'current'`    
 `engineering_bay`: Allows for engineering projects to be completed. Stats: `'max_facility', 'repair_speed', 'construction_speed'`    
 `research`: Allows for research and development of special projects among the fleet. Stats: `'max_facility', 'speed'`        
-`logistics`: Improves logistics and management throughout the fleet. Stats: `'speed', 'capacity'`      
+`logistics`: Improves logistics and management throughout the fleet. Stats: `'speed', 'capacity', 'effectiveness'`      
 `computing`: Works in a similar fashion to logistics, can also be used for other purposes. Stats: `'speed', 'vulnerability`    
 `pilot's_briefing_room`: Where pilots can be briefed for their missions. Stats: `'planning', 'organisation', 'skill_boost', 'morale'`     
 `launch_deck`: Allows for the use of launch pods for rapid deployment. Stats: `'capacity', 'speed', 'faultiness`    
