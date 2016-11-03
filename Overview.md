@@ -1,9 +1,21 @@
-Hello! This is just a test page but this is where i'll be detailing the basic game mechanics and core concepts to the game's development!
+This is a page that will discuss how the game will work without the implementation of code or anything of the likes. Nothing too technical, apart from some maths, just game stuff.
 
-# Resource management
+# The Galaxy
 
-Resource management is one of the key pillars of the game. 
+The galaxy.
 
-# Fleet Management
+# The Fleet and Navigation
 
 The player has direct control over the fleets of the last surviving humans from the 12 colonies.
+
+# Population and Happiness
+
+# Politics and Factions
+
+# Logistics, Production, and Resources
+
+# Combat
+
+# Story and Events.
+
+# Research and Technology.
