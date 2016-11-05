@@ -41,6 +41,7 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 `crew`: The crew number for the ship. 
 `structure`: A list of the layers of hull and armor, which then each have their own max health and current health. i.e., `{'armor': [1000, 500], 'hull': [100, 90]}`.   
 `subsystems`: A list of subsystem objects.  
+`stats`: A list of all combined stats for the ship.   
 `mass`: mass of the ship  
 `acceleration`: The speed of the ship. Defined from engine subsystem and mass of the ship  
 
@@ -59,7 +60,7 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 ***
 
 ### Subsystem Types    
-These are all the names of subsystems, and stats are assigned to them. Ones above the HR are compulsory for every ship unless stated otherwise, and below are extras for special bonuses.      
+These are all the names of subsystems, and stats are assigned to them. Ones above the HR are compulsory for every ship unless stated otherwise, and below are extras for special bonuses. These will also be changed if upgraded and the likes.      
 `navigation`:  Where the ship is piloted from. Can also double as a `command` module. Stats: `'manoeuvre', 'warp_timer'`   
 `propulsion`: Every ship needs engines. Stats: `'thrust_max', 'thrust_current', 'manoeuvre', 'fuel_consumption'`   
 `fuel_storage`: Fuel for `propulsion` module. Stats: `'max', 'current', 'fuel_type'`    
@@ -82,5 +83,6 @@ These are all the names of subsystems, and stats are assigned to them. Ones abov
 `chapel`: Allows for a dedicated space for religious purposes. Stats: `'size', 'beauty'`        
 `recreational`: Allows for a rec space. Stats: `'size', 'furnishing'`       
 `court`: A dedicated justice department can effect the population's happiness/morale/contention. Stats: `'size'`       
-`cargo_bay`: A dedicated spot for storing large cargo. Stats: `'max', 'current', 'storage'`        
+`cargo_bay`: A dedicated spot for storing large cargo. Stats: `'max', 'current', 'storage'`   
+implementation needed: `DRADIS`, `Nutrino Sensor`, `Jammer`      
 
