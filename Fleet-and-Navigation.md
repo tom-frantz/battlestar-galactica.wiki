@@ -84,5 +84,5 @@ These are all the names of subsystems, and stats are assigned to them. Ones abov
 `recreational`: Allows for a rec space. Stats: `'size', 'furnishing'`       
 `court`: A dedicated justice department can effect the population's happiness/morale/contention. Stats: `'size'`       
 `cargo_bay`: A dedicated spot for storing large cargo. Stats: `'max', 'current', 'storage'`   
-implementation needed: `DRADIS`, `Nutrino Sensor`, `Jammer`      
+implementation needed: `DRADIS`, `Nutrino Sensor`, `Jammer`, `Medical`      
 
