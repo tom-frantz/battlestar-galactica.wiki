@@ -8,6 +8,8 @@
 
 [Fleet and Navigation](https://github.com/Tomato150/battlestar-galactica/wiki/Fleet-and-Navigation)
 
+[Characters and Skills](https://github.com/Tomato150/battlestar-galactica/wiki/Characters-and-Skills)
+
 [Population and Happiness](https://github.com/Tomato150/battlestar-galactica/wiki/Population-and-Happiness)
 
 [Politics and Factions](https://github.com/Tomato150/battlestar-galactica/wiki/Politics-and-Factions)
