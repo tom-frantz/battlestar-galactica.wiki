@@ -48,6 +48,18 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 
 *** 
 
+### Ship Types #   
+`battlestar`  
+`passenger`  
+`mining`   
+`sewage`   
+`resort`   
+`viper`   
+`raptor`   
+
+
+***
+
 ### Subsystems (object) #
 `name`: The the name of the subsystem.    
 `hp`: The max and current HP for subsystem.   
