@@ -54,8 +54,21 @@ This will also soon contain all the methods, such as `apply_damage()` or `increa
 `mining`   
 `sewage`   
 `resort`   
+`luxury`   
 `viper`   
 `raptor`   
+`prisoner_ship`  
+`freighter`   
+`greenhouse`  
+`other military ships`   
+`salvage`     
+`repair`
+`exploration`   
+`fuel_processing (refinery)`  
+`food_processing`  
+`supply`
+`refuelling`
+`hospital`
 
 
 ***
